@@ -189,6 +189,9 @@ This repository is built and maintained using the [automatic maintainer](https:/
 
 
 
+* **Tail-Likelihood Reinforcement Learning** [[paper](http://arxiv.org/abs/2609.02987)] 2026-09  
+      Shrinivas Ramasubramanian, Daman Arora, Fahim Tajwar, Guanning Zeng, Qingyang Wu, Zhongzhu Zhou, Chenfeng Xu, Haiwen Feng, Yuda Song, Aarti Singh, Ruslan Salakhutdinov, J. Andrew Bagnell, Jeff Schneider, Andrea Zanette.
+
 * **UpSkill: Mutual Information Skill Learning for Structured Response Diversity in LLMs** [[paper](http://arxiv.org/abs/2602.22296)] 2026-05  
       Devan Shah, Owen Yang, Daniel Yang, Chongyi Zheng, Benjamin Eysenbach.
 
